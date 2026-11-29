@@ -8,12 +8,14 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css" />
+  <script defer src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script defer src="analytics.js"></script>
 </head>
 <body>
 <header class="site-header"><nav class="nav container"><a class="brand" href="#home">PN<span>.</span></a><button class="menu-toggle" aria-label="Toggle navigation">☰</button>
 <div class="nav-links"><a href="#about">About</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact" class="nav-cta">Contact</a></div></nav></header>
 <main>
-<section id="home" class="hero"><div class="container hero-grid"><div>
+<section data-analytics-section="home" id="home" class="hero"><div class="container hero-grid"><div>
 <p class="eyebrow">OPERATIONS • BUSINESS OPERATIONS • ORDER MANAGEMENT</p>
 <h1>Making operations<br><span>run better.</span></h1>
 <p class="hero-copy">I’m <strong>Prathyush N</strong>, an Operations professional based in Bengaluru, focused on service delivery, process coordination, stakeholder management and continuous improvement.</p>
@@ -23,12 +25,12 @@
 <h2>Operations<br>Executive</h2><p>DriveU Mobility Solutions · Order lifecycle management · SLA adherence · Escalation handling · Reporting</p>
 <div class="card-footer">Driven by clarity, ownership and measurable outcomes.</div></div></div></section>
 
-<section id="about" class="section"><div class="container two-column"><div><p class="eyebrow">01 / ABOUT ME</p><h2>Organised thinking.<br>Practical execution.</h2></div>
+<section data-analytics-section="about" id="about" class="section"><div class="container two-column"><div><p class="eyebrow">01 / ABOUT ME</p><h2>Organised thinking.<br>Practical execution.</h2></div>
 <div class="section-copy"><p>I am a B.Com graduate with experience in operations and business development. In my current work, I support end-to-end service delivery, from order initiation and allocation to fulfilment, issue resolution and closure.</p>
 <p>I enjoy working across teams, identifying bottlenecks, maintaining accurate records and ensuring that processes meet defined SOPs, SLAs and turnaround times. I’m especially interested in Operations, Business Operations, Order Management, Project and Product Management and Supply Chain roles.</p>
 <div class="about-tags"><span>Ownership</span><span>Coordination</span><span>Problem solving</span><span>Continuous improvement</span></div></div></div></section>
 
-<section id="experience" class="section tinted"><div class="container"><p class="eyebrow">02 / EXPERIENCE</p><h2>Experience that connects<br>people, process and performance.</h2>
+<section data-analytics-section="experience" id="experience" class="section tinted"><div class="container"><p class="eyebrow">02 / EXPERIENCE</p><h2>Experience that connects<br>people, process and performance.</h2>
 <div class="timeline"><article class="timeline-item"><div class="timeline-date">DEC 2024 – 2026</div><div class="timeline-content"><h3>Operations Executive</h3><p class="company">DriveU Mobility Solutions · Bengaluru</p><ul>
 <li>Manage end-to-end customer and client orders, bookings and service fulfilment.</li>
 <li>Allocate orders to drivers and coordinate with Supply, Customer Support and other teams.</li>
@@ -37,7 +39,7 @@
 <li>Track KPIs, TAT, SLA adherence and operational logs to support timely closure.</li>
 <li>Follow SOPs and maintain accurate status, issue and resolution records.</li></ul></div></article></div></div></section>
 
-<section id="skills" class="section"><div class="container"><p class="eyebrow">03 / CORE SKILLS</p><h2>What I bring to a team.</h2><div class="skills-grid">
+<section data-analytics-section="skills" id="skills" class="section"><div class="container"><p class="eyebrow">03 / CORE SKILLS</p><h2>What I bring to a team.</h2><div class="skills-grid">
 <div class="skill-card"><span>01</span><h3>Operations Management</h3><p>Order processing, fulfilment tracking, exception handling and closure.</p></div>
 <div class="skill-card"><span>02</span><h3>Stakeholder Management</h3><p>Customer, driver, supply, support, finance and cross-functional coordination.</p></div>
 <div class="skill-card"><span>03</span><h3>Process &amp; SLA Control</h3><p>SOP adherence, TAT monitoring, escalation management and root-cause follow-up.</p></div>
@@ -45,12 +47,12 @@
 <div class="skill-card"><span>05</span><h3>Client &amp; Account Support</h3><p>Customer engagement, relationship management, issue resolution and retention support.</p></div>
 <div class="skill-card"><span>06</span><h3>Tools &amp; Collaboration</h3><p>CRM workflows, Jira, Slack-based escalations and structured log tracking.</p></div></div></div></section>
 
-<section id="projects" class="section tinted"><div class="container"><p class="eyebrow">04 / WORK HIGHLIGHTS</p><h2>Operational work, presented<br>as practical case studies.</h2><div class="projects-grid">
-<article class="project-card"><div class="project-number">01</div><h3>Order Lifecycle Management</h3><p>Coordinating the journey from initiation and allocation through fulfilment, completion and closure while keeping stakeholders aligned.</p><div class="project-label">Order Management</div></article>
-<article class="project-card"><div class="project-number">02</div><h3>Escalation &amp; Issue Resolution</h3><p>Investigating operational exceptions, escalating through the right channels and maintaining clear issue-to-resolution records.</p><div class="project-label">Problem Solving</div></article>
-<article class="project-card"><div class="project-number">03</div><h3>KPI &amp; SLA Tracking</h3><p>Monitoring turnaround times, pending volumes, fulfilment status and performance indicators to support better decisions.</p><div class="project-label">Reporting &amp; Analytics</div></article></div></div></section>
+<section data-analytics-section="projects" id="projects" class="section tinted"><div class="container"><p class="eyebrow">04 / WORK HIGHLIGHTS</p><h2>Operational work, presented<br>as practical case studies.</h2><div class="projects-grid">
+<article class="project-card" data-analytics-item="Order Lifecycle Management"><div class="project-number">01</div><h3>Order Lifecycle Management</h3><p>Coordinating the journey from initiation and allocation through fulfilment, completion and closure while keeping stakeholders aligned.</p><div class="project-label">Order Management</div></article>
+<article class="project-card" data-analytics-item="Escalation & Issue Resolution"><div class="project-number">02</div><h3>Escalation &amp; Issue Resolution</h3><p>Investigating operational exceptions, escalating through the right channels and maintaining clear issue-to-resolution records.</p><div class="project-label">Problem Solving</div></article>
+<article class="project-card" data-analytics-item="KPI & SLA Tracking"><div class="project-number">03</div><h3>KPI &amp; SLA Tracking</h3><p>Monitoring turnaround times, pending volumes, fulfilment status and performance indicators to support better decisions.</p><div class="project-label">Reporting &amp; Analytics</div></article></div></div></section>
 
-<section id="contact" class="section contact-section"><div class="container contact-box"><div>
+<section data-analytics-section="contact" id="contact" class="section contact-section"><div class="container contact-box"><div>
 <p class="eyebrow">05 / CONTACT</p><h2>Let’s build something<br><span>efficient.</span></h2>
 <p class="contact-copy">Open to opportunities in Operations, Business Operations, Order Management, Project and Product Management and Supply Chain Management.</p>
 <form id="cf"><input name="name" placeholder="Your name" required maxlength="80"><input name="email" type="email" placeholder="Your email" required maxlength="120"><textarea name="message" rows="4" placeholder="Your message" required maxlength="1500"></textarea><button class="btn send" type="submit">Send message</button><small id="cs" role="status" style="color:#b9b4dc"></small></form></div>
